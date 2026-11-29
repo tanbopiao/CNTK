@@ -382,3 +382,13 @@ Halide Binary Convolution
 
 See more in the [Release Notes](https://docs.microsoft.com/en-us/cognitive-toolkit/ReleaseNotes/CNTK_2_4_Release_Notes).
 Get the Release from the [CNTK Releases page](https://github.com/Microsoft/CNTK/releases).
+
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-11-29 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：microsoft/CNTK（已归档，末次提交 2023-03）
+- 许可：自定义条款（**归内**：仅保存研究与深读，不进对外服务）
+- 保存定位：架构深读素材；按「已定格上游」口径研究
