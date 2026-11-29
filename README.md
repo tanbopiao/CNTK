@@ -392,3 +392,5 @@ Get the Release from the [CNTK Releases page](https://github.com/Microsoft/CNTK/
 - 上游：microsoft/CNTK（已归档，末次提交 2023-03）
 - 许可：自定义条款（**归内**：仅保存研究与深读，不进对外服务）
 - 保存定位：架构深读素材；按「已定格上游」口径研究
+- 保存价值：微软深度学习框架史料：分布式训练设计的演进参照
+- 利用方案：深读（框架演进史）；自定义条款归内不对外服务
