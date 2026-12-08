@@ -394,3 +394,9 @@ Get the Release from the [CNTK Releases page](https://github.com/Microsoft/CNTK/
 - 保存定位：架构深读素材；按「已定格上游」口径研究
 - 保存价值：微软深度学习框架史料：分布式训练设计的演进参照
 - 利用方案：深读（框架演进史）；自定义条款归内不对外服务
+
+
+## Preservation note
+
+This repository is a preservation fork of microsoft/CNTK. The upstream project has been archived and is no longer actively maintained; This fork keeps the code
+publicly accessible for study and reference. The original license terms apply.
